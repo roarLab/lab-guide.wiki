@@ -9,14 +9,13 @@ Please note this is still a work in progress; not all pages are up yet! For avai
 ## General ##
 * [Lab locations](Lab-Locations)
 * [List of Projects](Projects)
+* [KPI of Projects](KPI)
 * [List of Patents](Patents)
-* [Cycle of Processes](Cycle-of-Processes)
-* [Preferred Suppliers](Preferred-Suppliers)
-* [Tools and Software](Tools-and-Software)
 * [List of Talent](https://github.com/roarlab2/confidential/blob/main/List%20of%20Talent.md)
 
-## Contents ##
-* [KPI of Projects](KPI)
+## Lab Operations ##
+* [Cycle of Processes](Cycle-of-Processes)
+* [Tools and Software](Tools-and-Software)
 * [Hiring of Employees](Hiring)
 * [Asset Management](Asset-Management)
 
@@ -28,9 +27,10 @@ Please note this is still a work in progress; not all pages are up yet! For avai
 * [TEPs Application](TEPs-Application)
 * [Student Researcher Application](Student-Researcher-Application)
 
-## Finance ##
-* [Central Fund, P-Card, Central Fund Card](Central-Fund,-P-Card,-Central-Fund-Card)
+## Finance and Procurement ##
 * [Payment and Claims](Payment-and-Claims)
+* [Central Fund, P-Card, Central Fund Card](Central-Fund,-P-Card,-Central-Fund-Card)
+* [Preferred Suppliers](Preferred-Suppliers)
 
 ## How to Handover ##
 * [Project Handover to Client Guide](Project-Handover-to-Client)
