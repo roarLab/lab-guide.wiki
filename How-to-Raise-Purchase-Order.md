@@ -22,7 +22,7 @@ Upon reception of goods, Goods Receipt must be done on system to process payment
 > Dear Finance Colleague,
 > 
 > Please process payment to the supplier as indicated below. I confirm that the details provided and scanned invoice is true, correct and complete.
-> ![GR template reference](https://github.com/roarlab2/lab-guide/blob/master/images/ap_template.png)
+> ![GR template reference](https://github.com/roarlab/lab-guide/blob/master/images/ap_template.png)
 >
 > Thanks,
  
