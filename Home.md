@@ -11,7 +11,7 @@ Please note this is still a work in progress; not all pages are up yet! For avai
 * [List of Projects](Projects)
 * [KPI of Projects](KPI)
 * [List of Patents](Patents)
-* [List of Talent](https://github.com/roarlab2/confidential/blob/main/List%20of%20Talent.md)
+* [List of Talent](https://github.com/roarlab/confidential/blob/main/List%20of%20Talent.md)
 
 ## Lab Operations ##
 * [Cycle of Processes](Cycle-of-Processes)
