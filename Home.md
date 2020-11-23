@@ -41,6 +41,7 @@ Please note this is still a work in progress; not all pages are up yet! For avai
 * [How to Raise Purchase Order](How-to-Raise-Purchase-Order)
 * [A' Design Award & Competition Application](Application-for-A'-Design-Award-&-Competition)
 * [Patent and Licensing Guide](Patent-and-Licensing)
+* [How to use Github](How-to-use-Github)
 
 ## Emergency/ When All Else Fails ##
 * [Help! Who to find for your problem](Help-and-Contact)
