@@ -1,7 +1,7 @@
 This page is divided into 3 sections: 
-- organization functions, refers to the [ROAR Lab organization](https://github.com/roarLab) for team management
-- repository functions
-- git commands
+- Organization functions, refers to the [ROAR Lab organization](https://github.com/roarLab) for team management
+- Repository functions
+- Version control
 
 ## Organization functions
 
@@ -22,8 +22,10 @@ To create a new repository under ROAR Lab, make sure you've set the owner to ROA
 ### Adding collaborators or teams
 Collaborators can be added on repository creation, or under settings in the repository page.
 
-## Git Commands
-These are mainly to upload and compare code in to repository. Main commands:
+## Version Control
+[Source](https://git-scm.com/)  
+Git commands are used for version control in a repository. 
+Main commands:
 - git pull, this fetches and downloads code from the selected branch (origin)
 - git commit, this marks your changes in your working copy of the repository
 - git push, this uploads your commit to your selected branch
