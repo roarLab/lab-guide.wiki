@@ -1,5 +1,5 @@
 # How to Git
-This page is divided into 3 sections: 
+This page is divided into two sections: 
 - organization functions, refers to the [ROAR Lab](https://github.com/roarLab) organization for team management
 - repository functions
 - git commands
@@ -18,15 +18,18 @@ An optional function for project management. You can set milestones, deadlines a
 
 ### Creating a new Repository
 Repositories are a great way for keeping track of progress, whether for code or documentation.  
-To create a new repository under ROAR Lab, make sure you've set the owner to roarLab
+To create a new repository under ROAR Lab, make sure you've set the owner to ROAR Lab
 
 ### Adding collaborators or teams
 These can be added on repository creation, or under settings in the repository page.
 
 ## Git Commands
 These are mainly to upload and compare code in to repository. Main commands:
-- pull, this fetches code from the branch you are tracking (origin)
-- push, this uploads 
+- git pull, this fetches and downloads code from the selected branch (origin)
+- git commit, this marks your changes in your working copy of the repository
+- git push, this uploads your commit to your selected branch
+
+It is recommended to use a GUI for this if you find . [Link for some options](https://git-scm.com/downloads/guis)
 
 The main trouble mainly comes when the are conflicts in versions, ie.  
 another person edited a file you were working on and you are unable to push your code
