@@ -3,13 +3,13 @@ This page is divided into 3 sections:
 - repository functions
 - git commands
 
-## Inviting team members (for project leads)
-If you are not added to the ROAR lab group, please inform your project leads
-
 ## Organization functions
 
 ### Teams
 Teams are a great way to keep track of project members; allowing you to assign projects and repositories to the entire team.
+#### Inviting team members (for project leads)
+If you are not added to the ROAR lab group, please inform your project leads
+
 ### Projects
 An optional function for project management. You can set milestones, deadlines and deliverables; and assign these as task to specific team members.
 
