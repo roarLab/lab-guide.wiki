@@ -1,5 +1,5 @@
 This page is divided into 3 sections: 
-- organization functions, refers to the [ROAR Lab](https://github.com/roarLab) organization for team management
+- organization functions, refers to the [ROAR Lab organization](https://github.com/roarLab) for team management
 - repository functions
 - git commands
 
