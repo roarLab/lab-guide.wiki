@@ -8,7 +8,7 @@ This page is divided into 3 sections:
 ### Teams
 Teams are a great way to keep track of project members; allowing you to assign projects and repositories to the entire team.
 #### Inviting team members (for project leads)
-If you are not added to the ROAR lab group, please inform your project leads
+If you are not added to the ROAR lab group, please inform your project leads or anyone from the [Project Management Office](https://github.com/orgs/roarLab/teams/project-management-office/members).
 
 ### Projects
 An optional function for project management. You can set milestones, deadlines and deliverables; and assign these as task to specific team members.
