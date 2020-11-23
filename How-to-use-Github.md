@@ -1,5 +1,4 @@
-# How to Git
-This page is divided into two sections: 
+This page is divided into 3 sections: 
 - organization functions, refers to the [ROAR Lab](https://github.com/roarLab) organization for team management
 - repository functions
 - git commands
