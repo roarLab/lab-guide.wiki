@@ -28,7 +28,7 @@ These are mainly to upload and compare code in to repository. Main commands:
 - git commit, this marks your changes in your working copy of the repository
 - git push, this uploads your commit to your selected branch
 
-It is recommended to use a GUI for this if you find . [Link for some options](https://git-scm.com/downloads/guis)
+It is recommended to use a GUI for this. [Link for some options](https://git-scm.com/downloads/guis)
 
 The main trouble mainly comes when the are conflicts in versions, ie.  
 another person edited a file you were working on and you are unable to push your code so if possible, try to segregate work files to prevent headaches in code merging.
