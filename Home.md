@@ -1,6 +1,7 @@
 # Welcome to the ROARLab Wiki!
 
 The ROARLab wiki aims to be the one stop page for all lab related info, navigate to the different tabs to find out more information for your queries.  
+  
 If you are a member of ROAR Lab but you are not yet added to the [ROAR lab organization](https://github.com/roarLab), please inform your project lead(s) or anyone from the [Project Management Office](https://github.com/orgs/roarLab/teams/project-management-office/members).
   
 **!!!  
