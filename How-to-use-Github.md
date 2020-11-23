@@ -1,7 +1,7 @@
 This page is divided into 3 sections: 
 - Organization functions, refers to the [ROAR Lab organization](https://github.com/roarLab) for team management
 - Repository functions
-- Version control
+- Version control, the nit and grit for code synchronization in repository 
 
 ## Organization functions
 
