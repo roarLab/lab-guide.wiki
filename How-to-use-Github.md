@@ -20,7 +20,7 @@ Repositories are a great way for keeping track of progress, whether for code or 
 To create a new repository under ROAR Lab, make sure you've set the owner to ROAR Lab
 
 ### Adding collaborators or teams
-These can be added on repository creation, or under settings in the repository page.
+Collaborators can be added on repository creation, or under settings in the repository page.
 
 ## Git Commands
 These are mainly to upload and compare code in to repository. Main commands:
@@ -31,4 +31,4 @@ These are mainly to upload and compare code in to repository. Main commands:
 It is recommended to use a GUI for this if you find . [Link for some options](https://git-scm.com/downloads/guis)
 
 The main trouble mainly comes when the are conflicts in versions, ie.  
-another person edited a file you were working on and you are unable to push your code
+another person edited a file you were working on and you are unable to push your code so if possible, try to segregate work files to prevent headaches in code merging.
