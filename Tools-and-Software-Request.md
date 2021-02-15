@@ -1,6 +1,5 @@
 Below are a list of software commonly used in Roarlab:
 
-## Software
 * Solidworks
 * Ansys
 * Adobe Creative Cloud (For staff, please request this from IT with reason if needed)
