@@ -1,3 +1,7 @@
+**!!!  
+Please follow the procedures for respective amount strictly.
+!!!**
+
 ## 1. For SUTD Staff:
 ### 1.1 Purchases below S$500
 Self-purchase, claim and reimbursement by SUTD (FPMS).  
