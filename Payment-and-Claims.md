@@ -1,5 +1,5 @@
 **!!!  
-Please follow the procedures for respective amount strictly.
+Please follow the procedures for respective amount strictly.  
 !!!**
 
 ## 1. For SUTD Staff:
