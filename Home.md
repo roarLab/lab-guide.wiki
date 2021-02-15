@@ -11,27 +11,20 @@ Please note this is still a work in progress; not all pages are up yet! For avai
 ## General ##
 * [Lab locations](Lab-Locations)
 * [List of Projects](Projects)
-* [KPI of Projects](KPI)
-* [List of Patents](Patents)
 * [List of Talent](https://github.com/roarlab/confidential/blob/main/List%20of%20Talent.md)
 
-## Lab Operations ##
-* [Cycle of Processes](Cycle-of-Processes)
-* [Tools and Software](Tools-and-Software)
-* [Hiring of Employees](Hiring)
+## Management ##
+* [Project Management](Project-Management)
 * [Asset Management](Asset-Management)
 
 ## Request and Application ##
 * [3D Printing Usage](3D-Printing-Usage)
 * [Lab Access Request](Lab-Access-Request)
-* [Software Request](Software-Request)
-* [Laptop Procurement Form](https://forms.gle/sfgVqya24zmkrG8u9)
-* [TEPs Application](TEPs-Application)
-* [Student Researcher Application](Student-Researcher-Application)
+* [Tools and Software Request](Tools-and-Software-Request)
+* [Laptop Request](Laptop-Request)
 
 ## Finance and Procurement ##
 * [Payment and Claims](Payment-and-Claims)
-* [Central Fund, P-Card, Central Fund Card](Central-Fund,-P-Card,-Central-Fund-Card)
 * [Preferred Suppliers](Preferred-Suppliers)
 
 ## How to Handover ##
