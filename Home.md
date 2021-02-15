@@ -11,7 +11,6 @@ Please note this is still a work in progress; not all pages are up yet! For avai
 ## General ##
 * [Lab locations](Lab-Locations)
 * [List of Projects](Projects)
-* [List of Talent](https://github.com/roarlab/confidential/blob/main/List%20of%20Talent.md)
 
 ## Request and Application ##
 * [3D Printing Usage](3D-Printing-Usage)
