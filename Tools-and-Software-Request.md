@@ -1,4 +1,4 @@
-Below are a list of software commonly used in Roarlab:
+Below is a list of software commonly used in Roarlab:
 
 * Solidworks
 * Ansys
