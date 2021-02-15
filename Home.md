@@ -12,7 +12,7 @@ Please note this is still a work in progress; not all pages are up yet! For avai
 * [Lab locations](Lab-Locations)
 * [List of Projects](Projects)
 
-## Request and Application ##
+## Lab Resources ##
 * [3D Printing Usage](3D-Printing-Usage)
 * [Lab Access Request](Lab-Access-Request)
 * [Tools and Software Request](Tools-and-Software-Request)
