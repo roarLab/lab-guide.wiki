@@ -13,10 +13,6 @@ Please note this is still a work in progress; not all pages are up yet! For avai
 * [List of Projects](Projects)
 * [List of Talent](https://github.com/roarlab/confidential/blob/main/List%20of%20Talent.md)
 
-## Management ##
-* [Project Management](Project-Management)
-* [Asset Management](Asset-Management)
-
 ## Request and Application ##
 * [3D Printing Usage](3D-Printing-Usage)
 * [Lab Access Request](Lab-Access-Request)
@@ -27,7 +23,9 @@ Please note this is still a work in progress; not all pages are up yet! For avai
 * [Payment and Claims](Payment-and-Claims)
 * [Preferred Suppliers](Preferred-Suppliers)
 
-## How to Handover ##
+## Management ##
+* [Project Management](Project-Management)
+* [Asset Management](Asset-Management)
 * [Project Handover to Client Guide](Project-Handover-to-Client)
 * [Project Handover Upon Exit](Project-Handover-Upon-Exit)
 
