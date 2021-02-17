@@ -2,11 +2,7 @@
 
 The ROARLab wiki aims to be the one stop page for all lab related info, navigate to the different tabs to find out more information for your queries.  
   
-If you are a member of ROAR Lab but you are not yet added to the [ROAR lab organization](https://github.com/roarLab), please inform your project lead(s) or anyone from the [Project Management Office](https://github.com/orgs/roarLab/teams/project-management-office/members).
-  
-**!!!  
-Please note this is still a work in progress; not all pages are up yet! For available resources and guides, please access from the contents/guides sidebar on the right (bottom for small mobile/small displays).  
-!!!**
+If you are a member of ROAR Lab but you are not yet added to the [ROAR lab organization](https://github.com/roarLab), please inform your project lead(s) or anyone from the [Project Management Office](https://github.com/orgs/roarLab/teams/project-management-office/members).  
 
 ## General ##
 * [Lab locations](Lab-Locations)
