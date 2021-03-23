@@ -1,5 +1,7 @@
 Please contact project managers individually should the project resources be private.
 
+![ROAR Lab Organisation Chart](https://github.com/roarLab/lab-guide/blob/master/images/Roar%20Lab%20Org%20Chart.png)
+
 ## Funded Projects
 * Ermine II: [Repository](https://github.com/binaray/Tiley) | [Documentation]() - RGAST1907
 * WASP (with CGH and CHART): [Repository](https://github.com/binaray/Tiley) | [Documentation]() - RGAST1910
