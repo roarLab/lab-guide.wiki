@@ -1,6 +1,6 @@
 Please contact project managers individually should the project resources be private.
 
-
+![Roar Lab Org Chart](https://github.com/roarLab/lab-guide/blob/master/images/Roar%20Lab%20Org%20Chart.png)
 [Org Chart Link](https://drive.google.com/file/d/1VmDc97tsWbOyaVSEtem2k46VZjvUP5iF/view?usp=sharing)
 
 ## Funded Projects
